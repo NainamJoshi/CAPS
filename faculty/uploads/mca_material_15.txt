@@ -1,0 +1,7 @@
+﻿MCA Course Notes
+
+Subject: Data Analytics
+Semester: 3
+
+Demo course material for the Master of Computer Applications program. Use this note as a starting point for lectures, lab work, revision, and project preparation in Data Analytics.
+

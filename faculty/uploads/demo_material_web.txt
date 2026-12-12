@@ -1,0 +1,1 @@
+﻿Demo study material for Web Application Development. Topics: HTML, CSS, PHP, and secure form handling.

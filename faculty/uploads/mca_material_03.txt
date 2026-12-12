@@ -1,0 +1,7 @@
+﻿MCA Course Notes
+
+Subject: Database Management Systems
+Semester: 1
+
+Demo course material for the Master of Computer Applications program. Use this note as a starting point for lectures, lab work, revision, and project preparation in Database Management Systems.
+

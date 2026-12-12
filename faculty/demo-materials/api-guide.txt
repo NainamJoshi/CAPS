@@ -1,0 +1,4 @@
+CAPS Demo Study Material
+Web Application Development
+
+REST APIs expose resources through HTTP. GET reads, POST creates, PUT or PATCH updates, and DELETE removes. Validate input on the server and return clear status codes.

@@ -1,0 +1,1 @@
+﻿Demo study material for Database Management Systems. Topics: relational models, SQL, normalization, and transactions.

@@ -1,0 +1,4 @@
+CAPS Demo Study Material
+Linear Algebra
+
+A matrix represents a linear transformation. For a square matrix A, an eigenvector v satisfies Av = lambda v. Check dimensions before multiplying matrices.

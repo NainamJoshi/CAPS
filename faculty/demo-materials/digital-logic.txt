@@ -1,0 +1,4 @@
+CAPS Demo Study Material
+Digital Electronics
+
+Combinational logic depends on current inputs. Sequential logic also stores state. Draw timing diagrams to verify clocked circuit behavior and setup requirements.

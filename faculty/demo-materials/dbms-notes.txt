@@ -1,0 +1,4 @@
+CAPS Demo Study Material
+Database Management Systems
+
+Relational design: identify entities, choose primary keys, and represent relationships with foreign keys. Normalize tables to reduce repeated data and update anomalies. Use parameterized queries for database input.
